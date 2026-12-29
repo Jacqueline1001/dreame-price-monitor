@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T09:22:48.226506",
+  "generated_at": "2026-12-29T09:07:50.835709",
   "latest_prices": [
     {
-      "id": 8,
+      "id": 11,
       "product_id": "babylisspro-titanium",
       "product_name": "BaBylissPRO Titanium",
       "brand": "BaBylissPRO",
@@ -14,13 +14,13 @@
       "price": 474.9,
       "currency": "BRL",
       "url": "",
-      "fetched_at": "2026-12-28T09:20:05.223386",
+      "fetched_at": "2026-12-29T09:04:13.900103",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 7,
+      "id": 10,
       "product_id": "babylisspro-titanium",
       "product_name": "BaBylissPRO Titanium",
       "brand": "BaBylissPRO",
@@ -32,13 +32,13 @@
       "price": 2239.2,
       "currency": "MXN",
       "url": "",
-      "fetched_at": "2026-12-28T09:20:02.888831",
+      "fetched_at": "2026-12-29T09:04:11.452373",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 9,
+      "id": 12,
       "product_id": "babylisspro-titanium",
       "product_name": "BaBylissPRO Titanium",
       "brand": "BaBylissPRO",
@@ -47,34 +47,34 @@
       "market_name": "Saudi Arabia",
       "platform": "amazon",
       "platform_name": "Amazon",
-      "price": 307.47,
+      "price": 297.0,
       "currency": "SAR",
       "url": "",
-      "fetched_at": "2026-12-28T09:20:27.776495",
+      "fetched_at": "2026-12-29T09:04:36.297941",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 5,
+      "id": 8,
       "product_id": "dyson-corrale",
       "product_name": "Dyson Corrale",
       "brand": "Dyson",
       "category": "flat_iron",
-      "market": "MX",
-      "market_name": "Mexico",
+      "market": "BR",
+      "market_name": "Brazil",
       "platform": "amazon",
       "platform_name": "Amazon",
-      "price": 11888.97,
-      "currency": "MXN",
+      "price": 3399.99,
+      "currency": "BRL",
       "url": "",
-      "fetched_at": "2026-12-28T09:19:18.482839",
+      "fetched_at": "2026-12-29T09:03:36.862357",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 6,
+      "id": 9,
       "product_id": "dyson-corrale",
       "product_name": "Dyson Corrale",
       "brand": "Dyson",
@@ -86,13 +86,13 @@
       "price": 1999.0,
       "currency": "SAR",
       "url": "",
-      "fetched_at": "2026-12-28T09:20:00.544201",
+      "fetched_at": "2026-12-29T09:04:08.878572",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 11,
+      "id": 14,
       "product_id": "remington-flat-iron",
       "product_name": "Remington Flat Iron",
       "brand": "Remington",
@@ -104,13 +104,13 @@
       "price": 780.08,
       "currency": "BRL",
       "url": "",
-      "fetched_at": "2026-12-28T09:20:41.456906",
+      "fetched_at": "2026-12-29T09:04:41.027809",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 10,
+      "id": 13,
       "product_id": "remington-flat-iron",
       "product_name": "Remington Flat Iron",
       "brand": "Remington",
@@ -119,16 +119,16 @@
       "market_name": "Mexico",
       "platform": "amazon",
       "platform_name": "Amazon",
-      "price": 1061.77,
+      "price": 1064.39,
       "currency": "MXN",
       "url": "",
-      "fetched_at": "2026-12-28T09:20:30.131857",
+      "fetched_at": "2026-12-29T09:04:38.706523",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 12,
+      "id": 15,
       "product_id": "remington-flat-iron",
       "product_name": "Remington Flat Iron",
       "brand": "Remington",
@@ -137,34 +137,16 @@
       "market_name": "Saudi Arabia",
       "platform": "amazon",
       "platform_name": "Amazon",
-      "price": 118.27,
+      "price": 117.59,
       "currency": "SAR",
       "url": "",
-      "fetched_at": "2026-12-28T09:21:04.022728",
+      "fetched_at": "2026-12-29T09:05:03.695632",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 15,
-      "product_id": "dreame-pocket-ultra",
-      "product_name": "Dreame Pocket Ultra",
-      "brand": "Dreame",
-      "category": "hair_dryer",
-      "market": "AE",
-      "market_name": "UAE",
-      "platform": "amazon",
-      "platform_name": "Amazon",
-      "price": 66.14,
-      "currency": "AED",
-      "url": "",
-      "fetched_at": "2026-12-28T09:21:13.799658",
-      "changed": 0,
-      "old_price": null,
-      "change_pct": null
-    },
-    {
-      "id": 14,
+      "id": 17,
       "product_id": "dreame-pocket-ultra",
       "product_name": "Dreame Pocket Ultra",
       "brand": "Dreame",
@@ -173,16 +155,16 @@
       "market_name": "Brazil",
       "platform": "amazon",
       "platform_name": "Amazon",
-      "price": 131.19,
+      "price": 14999.0,
       "currency": "BRL",
       "url": "",
-      "fetched_at": "2026-12-28T09:21:08.442665",
+      "fetched_at": "2026-12-29T09:05:08.595629",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 13,
+      "id": 16,
       "product_id": "dreame-pocket-ultra",
       "product_name": "Dreame Pocket Ultra",
       "brand": "Dreame",
@@ -194,31 +176,31 @@
       "price": 1922.53,
       "currency": "MXN",
       "url": "",
-      "fetched_at": "2026-12-28T09:21:06.324920",
+      "fetched_at": "2026-12-29T09:05:06.167431",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 16,
-      "product_id": "dreame-pocket-ultra",
-      "product_name": "Dreame Pocket Ultra",
-      "brand": "Dreame",
+      "id": 20,
+      "product_id": "dyson-supersonic",
+      "product_name": "Dyson Supersonic",
+      "brand": "Dyson",
       "category": "hair_dryer",
-      "market": "SA",
-      "market_name": "Saudi Arabia",
+      "market": "AE",
+      "market_name": "UAE",
       "platform": "amazon",
       "platform_name": "Amazon",
-      "price": 113.22,
-      "currency": "SAR",
+      "price": 2089.05,
+      "currency": "AED",
       "url": "",
-      "fetched_at": "2026-12-28T09:21:19.168054",
+      "fetched_at": "2026-12-29T09:05:59.560142",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 18,
+      "id": 19,
       "product_id": "dyson-supersonic",
       "product_name": "Dyson Supersonic",
       "brand": "Dyson",
@@ -230,13 +212,13 @@
       "price": 2999.99,
       "currency": "BRL",
       "url": "",
-      "fetched_at": "2026-12-28T09:21:26.854291",
+      "fetched_at": "2026-12-29T09:05:53.817647",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 17,
+      "id": 18,
       "product_id": "dyson-supersonic",
       "product_name": "Dyson Supersonic",
       "brand": "Dyson",
@@ -245,34 +227,16 @@
       "market_name": "Mexico",
       "platform": "amazon",
       "platform_name": "Amazon",
-      "price": 4720.68,
+      "price": 4720.42,
       "currency": "MXN",
       "url": "",
-      "fetched_at": "2026-12-28T09:21:24.568609",
+      "fetched_at": "2026-12-29T09:05:51.354735",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
       "id": 24,
-      "product_id": "laifen-dryer",
-      "product_name": "Laifen Hair Dryer",
-      "brand": "Laifen",
-      "category": "hair_dryer",
-      "market": "AE",
-      "market_name": "UAE",
-      "platform": "amazon",
-      "platform_name": "Amazon",
-      "price": 362.99,
-      "currency": "AED",
-      "url": "",
-      "fetched_at": "2026-12-28T09:22:41.207969",
-      "changed": 0,
-      "old_price": null,
-      "change_pct": null
-    },
-    {
-      "id": 23,
       "product_id": "laifen-dryer",
       "product_name": "Laifen Hair Dryer",
       "brand": "Laifen",
@@ -284,13 +248,13 @@
       "price": 975.65,
       "currency": "BRL",
       "url": "",
-      "fetched_at": "2026-12-28T09:22:38.583872",
+      "fetched_at": "2026-12-29T09:07:09.536918",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 22,
+      "id": 23,
       "product_id": "laifen-dryer",
       "product_name": "Laifen Hair Dryer",
       "brand": "Laifen",
@@ -302,49 +266,13 @@
       "price": 2115.76,
       "currency": "MXN",
       "url": "",
-      "fetched_at": "2026-12-28T09:22:36.250957",
+      "fetched_at": "2026-12-29T09:07:07.019925",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 25,
-      "product_id": "laifen-dryer",
-      "product_name": "Laifen Hair Dryer",
-      "brand": "Laifen",
-      "category": "hair_dryer",
-      "market": "SA",
-      "market_name": "Saudi Arabia",
-      "platform": "amazon",
-      "platform_name": "Amazon",
-      "price": 359.0,
-      "currency": "SAR",
-      "url": "",
-      "fetched_at": "2026-12-28T09:22:46.722955",
-      "changed": 0,
-      "old_price": null,
-      "change_pct": null
-    },
-    {
-      "id": 21,
-      "product_id": "shark-hyperair",
-      "product_name": "Shark HyperAir",
-      "brand": "Shark",
-      "category": "hair_dryer",
-      "market": "AE",
-      "market_name": "UAE",
-      "platform": "amazon",
-      "platform_name": "Amazon",
-      "price": 1080.0,
-      "currency": "AED",
-      "url": "",
-      "fetched_at": "2026-12-28T09:22:13.896632",
-      "changed": 0,
-      "old_price": null,
-      "change_pct": null
-    },
-    {
-      "id": 20,
+      "id": 22,
       "product_id": "shark-hyperair",
       "product_name": "Shark HyperAir",
       "brand": "Shark",
@@ -353,16 +281,16 @@
       "market_name": "Brazil",
       "platform": "amazon",
       "platform_name": "Amazon",
-      "price": 1399.0,
+      "price": 1529.1,
       "currency": "BRL",
       "url": "",
-      "fetched_at": "2026-12-28T09:22:11.386738",
+      "fetched_at": "2026-12-29T09:06:24.420172",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 19,
+      "id": 21,
       "product_id": "shark-hyperair",
       "product_name": "Shark HyperAir",
       "brand": "Shark",
@@ -374,7 +302,25 @@
       "price": 2899.0,
       "currency": "MXN",
       "url": "",
-      "fetched_at": "2026-12-28T09:22:08.995521",
+      "fetched_at": "2026-12-29T09:06:21.991719",
+      "changed": 0,
+      "old_price": null,
+      "change_pct": null
+    },
+    {
+      "id": 2,
+      "product_id": "dreame-airstyle-pro",
+      "product_name": "Dreame Airstyle Pro",
+      "brand": "Dreame",
+      "category": "styler",
+      "market": "BR",
+      "market_name": "Brazil",
+      "platform": "amazon",
+      "platform_name": "Amazon",
+      "price": 3307.9,
+      "currency": "BRL",
+      "url": "",
+      "fetched_at": "2026-12-29T09:01:22.402805",
       "changed": 0,
       "old_price": null,
       "change_pct": null
@@ -392,13 +338,31 @@
       "price": 5247.19,
       "currency": "MXN",
       "url": "",
-      "fetched_at": "2026-12-28T09:16:21.284782",
+      "fetched_at": "2026-12-29T09:01:19.967008",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 2,
+      "id": 4,
+      "product_id": "dyson-airwrap",
+      "product_name": "Dyson Airwrap",
+      "brand": "Dyson",
+      "category": "styler",
+      "market": "BR",
+      "market_name": "Brazil",
+      "platform": "amazon",
+      "platform_name": "Amazon",
+      "price": 6855.66,
+      "currency": "BRL",
+      "url": "",
+      "fetched_at": "2026-12-29T09:02:07.198930",
+      "changed": 0,
+      "old_price": null,
+      "change_pct": null
+    },
+    {
+      "id": 3,
       "product_id": "dyson-airwrap",
       "product_name": "Dyson Airwrap",
       "brand": "Dyson",
@@ -407,46 +371,64 @@
       "market_name": "Mexico",
       "platform": "amazon",
       "platform_name": "Amazon",
-      "price": 9999.0,
+      "price": 11499.0,
       "currency": "MXN",
       "url": "",
-      "fetched_at": "2026-12-28T09:17:23.107673",
+      "fetched_at": "2026-12-29T09:02:04.853178",
       "changed": 0,
       "old_price": null,
       "change_pct": null
     },
     {
-      "id": 3,
-      "product_id": "shark-flexstyle",
-      "product_name": "Shark FlexStyle",
-      "brand": "Shark",
-      "category": "styler",
-      "market": "AE",
-      "market_name": "UAE",
-      "platform": "amazon",
-      "platform_name": "Amazon",
-      "price": 624.0,
-      "currency": "AED",
-      "url": "",
-      "fetched_at": "2026-12-28T09:19:13.589005",
-      "changed": 0,
-      "old_price": null,
-      "change_pct": null
-    },
-    {
-      "id": 4,
-      "product_id": "shark-flexstyle",
-      "product_name": "Shark FlexStyle",
-      "brand": "Shark",
+      "id": 5,
+      "product_id": "dyson-airwrap",
+      "product_name": "Dyson Airwrap",
+      "brand": "Dyson",
       "category": "styler",
       "market": "SA",
       "market_name": "Saudi Arabia",
       "platform": "amazon",
       "platform_name": "Amazon",
-      "price": 699.0,
+      "price": 1945.3,
       "currency": "SAR",
       "url": "",
-      "fetched_at": "2026-12-28T09:19:16.141949",
+      "fetched_at": "2026-12-29T09:02:29.696634",
+      "changed": 0,
+      "old_price": null,
+      "change_pct": null
+    },
+    {
+      "id": 7,
+      "product_id": "shark-flexstyle",
+      "product_name": "Shark FlexStyle",
+      "brand": "Shark",
+      "category": "styler",
+      "market": "BR",
+      "market_name": "Brazil",
+      "platform": "amazon",
+      "platform_name": "Amazon",
+      "price": 1547.55,
+      "currency": "BRL",
+      "url": "",
+      "fetched_at": "2026-12-29T09:02:34.939785",
+      "changed": 0,
+      "old_price": null,
+      "change_pct": null
+    },
+    {
+      "id": 6,
+      "product_id": "shark-flexstyle",
+      "product_name": "Shark FlexStyle",
+      "brand": "Shark",
+      "category": "styler",
+      "market": "MX",
+      "market_name": "Mexico",
+      "platform": "amazon",
+      "platform_name": "Amazon",
+      "price": 6043.99,
+      "currency": "MXN",
+      "url": "",
+      "fetched_at": "2026-12-29T09:02:32.258756",
       "changed": 0,
       "old_price": null,
       "change_pct": null
@@ -459,175 +441,168 @@
       "market": "MX",
       "platform": "amazon",
       "price": 5247.19,
-      "fetched_at": "2026-12-28T09:16:21.284782"
+      "fetched_at": "2026-12-29T09:01:19.967008"
+    },
+    {
+      "product_id": "dreame-airstyle-pro",
+      "market": "BR",
+      "platform": "amazon",
+      "price": 3307.9,
+      "fetched_at": "2026-12-29T09:01:22.402805"
     },
     {
       "product_id": "dyson-airwrap",
       "market": "MX",
       "platform": "amazon",
-      "price": 9999.0,
-      "fetched_at": "2026-12-28T09:17:23.107673"
+      "price": 11499.0,
+      "fetched_at": "2026-12-29T09:02:04.853178"
     },
     {
-      "product_id": "shark-flexstyle",
-      "market": "AE",
+      "product_id": "dyson-airwrap",
+      "market": "BR",
       "platform": "amazon",
-      "price": 624.0,
-      "fetched_at": "2026-12-28T09:19:13.589005"
+      "price": 6855.66,
+      "fetched_at": "2026-12-29T09:02:07.198930"
     },
     {
-      "product_id": "shark-flexstyle",
+      "product_id": "dyson-airwrap",
       "market": "SA",
       "platform": "amazon",
-      "price": 699.0,
-      "fetched_at": "2026-12-28T09:19:16.141949"
+      "price": 1945.3,
+      "fetched_at": "2026-12-29T09:02:29.696634"
+    },
+    {
+      "product_id": "shark-flexstyle",
+      "market": "MX",
+      "platform": "amazon",
+      "price": 6043.99,
+      "fetched_at": "2026-12-29T09:02:32.258756"
+    },
+    {
+      "product_id": "shark-flexstyle",
+      "market": "BR",
+      "platform": "amazon",
+      "price": 1547.55,
+      "fetched_at": "2026-12-29T09:02:34.939785"
     },
     {
       "product_id": "dyson-corrale",
-      "market": "MX",
+      "market": "BR",
       "platform": "amazon",
-      "price": 11888.97,
-      "fetched_at": "2026-12-28T09:19:18.482839"
+      "price": 3399.99,
+      "fetched_at": "2026-12-29T09:03:36.862357"
     },
     {
       "product_id": "dyson-corrale",
       "market": "SA",
       "platform": "amazon",
       "price": 1999.0,
-      "fetched_at": "2026-12-28T09:20:00.544201"
+      "fetched_at": "2026-12-29T09:04:08.878572"
     },
     {
       "product_id": "babylisspro-titanium",
       "market": "MX",
       "platform": "amazon",
       "price": 2239.2,
-      "fetched_at": "2026-12-28T09:20:02.888831"
+      "fetched_at": "2026-12-29T09:04:11.452373"
     },
     {
       "product_id": "babylisspro-titanium",
       "market": "BR",
       "platform": "amazon",
       "price": 474.9,
-      "fetched_at": "2026-12-28T09:20:05.223386"
+      "fetched_at": "2026-12-29T09:04:13.900103"
     },
     {
       "product_id": "babylisspro-titanium",
       "market": "SA",
       "platform": "amazon",
-      "price": 307.47,
-      "fetched_at": "2026-12-28T09:20:27.776495"
+      "price": 297.0,
+      "fetched_at": "2026-12-29T09:04:36.297941"
     },
     {
       "product_id": "remington-flat-iron",
       "market": "MX",
       "platform": "amazon",
-      "price": 1061.77,
-      "fetched_at": "2026-12-28T09:20:30.131857"
+      "price": 1064.39,
+      "fetched_at": "2026-12-29T09:04:38.706523"
     },
     {
       "product_id": "remington-flat-iron",
       "market": "BR",
       "platform": "amazon",
       "price": 780.08,
-      "fetched_at": "2026-12-28T09:20:41.456906"
+      "fetched_at": "2026-12-29T09:04:41.027809"
     },
     {
       "product_id": "remington-flat-iron",
       "market": "SA",
       "platform": "amazon",
-      "price": 118.27,
-      "fetched_at": "2026-12-28T09:21:04.022728"
+      "price": 117.59,
+      "fetched_at": "2026-12-29T09:05:03.695632"
     },
     {
       "product_id": "dreame-pocket-ultra",
       "market": "MX",
       "platform": "amazon",
       "price": 1922.53,
-      "fetched_at": "2026-12-28T09:21:06.324920"
+      "fetched_at": "2026-12-29T09:05:06.167431"
     },
     {
       "product_id": "dreame-pocket-ultra",
       "market": "BR",
       "platform": "amazon",
-      "price": 131.19,
-      "fetched_at": "2026-12-28T09:21:08.442665"
-    },
-    {
-      "product_id": "dreame-pocket-ultra",
-      "market": "AE",
-      "platform": "amazon",
-      "price": 66.14,
-      "fetched_at": "2026-12-28T09:21:13.799658"
-    },
-    {
-      "product_id": "dreame-pocket-ultra",
-      "market": "SA",
-      "platform": "amazon",
-      "price": 113.22,
-      "fetched_at": "2026-12-28T09:21:19.168054"
+      "price": 14999.0,
+      "fetched_at": "2026-12-29T09:05:08.595629"
     },
     {
       "product_id": "dyson-supersonic",
       "market": "MX",
       "platform": "amazon",
-      "price": 4720.68,
-      "fetched_at": "2026-12-28T09:21:24.568609"
+      "price": 4720.42,
+      "fetched_at": "2026-12-29T09:05:51.354735"
     },
     {
       "product_id": "dyson-supersonic",
       "market": "BR",
       "platform": "amazon",
       "price": 2999.99,
-      "fetched_at": "2026-12-28T09:21:26.854291"
+      "fetched_at": "2026-12-29T09:05:53.817647"
+    },
+    {
+      "product_id": "dyson-supersonic",
+      "market": "AE",
+      "platform": "amazon",
+      "price": 2089.05,
+      "fetched_at": "2026-12-29T09:05:59.560142"
     },
     {
       "product_id": "shark-hyperair",
       "market": "MX",
       "platform": "amazon",
       "price": 2899.0,
-      "fetched_at": "2026-12-28T09:22:08.995521"
+      "fetched_at": "2026-12-29T09:06:21.991719"
     },
     {
       "product_id": "shark-hyperair",
       "market": "BR",
       "platform": "amazon",
-      "price": 1399.0,
-      "fetched_at": "2026-12-28T09:22:11.386738"
-    },
-    {
-      "product_id": "shark-hyperair",
-      "market": "AE",
-      "platform": "amazon",
-      "price": 1080.0,
-      "fetched_at": "2026-12-28T09:22:13.896632"
+      "price": 1529.1,
+      "fetched_at": "2026-12-29T09:06:24.420172"
     },
     {
       "product_id": "laifen-dryer",
       "market": "MX",
       "platform": "amazon",
       "price": 2115.76,
-      "fetched_at": "2026-12-28T09:22:36.250957"
+      "fetched_at": "2026-12-29T09:07:07.019925"
     },
     {
       "product_id": "laifen-dryer",
       "market": "BR",
       "platform": "amazon",
       "price": 975.65,
-      "fetched_at": "2026-12-28T09:22:38.583872"
-    },
-    {
-      "product_id": "laifen-dryer",
-      "market": "AE",
-      "platform": "amazon",
-      "price": 362.99,
-      "fetched_at": "2026-12-28T09:22:41.207969"
-    },
-    {
-      "product_id": "laifen-dryer",
-      "market": "SA",
-      "platform": "amazon",
-      "price": 359.0,
-      "fetched_at": "2026-12-28T09:22:46.722955"
+      "fetched_at": "2026-12-29T09:07:09.536918"
     }
   ]
 }
